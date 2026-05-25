@@ -1,0 +1,22 @@
+# 1. Block massive dependency folders (stops node files from clogging up GitHub)
+node_modules/
+web/node_modules/
+
+# 2. Block Next.js local build caches (avoids code crash conflicts between machines)
+.next/
+web/.next/
+out/
+build/
+
+# 3. Block security secrets (forces your friend to enter his own local DB connection)
+.env
+.env.local
+.env.production
+*.env
+
+# 4. Block system garbage and local editor states
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+npm-debug.log*

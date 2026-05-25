@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: accuflow-db
+    restart: always
+    environment:
+      POSTGRES_USER: diocese_admin
+      POSTGRES_PASSWORD: secure_local_password
+      POSTGRES_DB: accuflow
+    ports:
+      - "5432:5432"
+    volumes:
+      - accuflow_data:/var/lib/postgresql/data
+
+volumes:
+  accuflow_data:
+    name: accuflow_database_volume
